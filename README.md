@@ -35,15 +35,15 @@ Use the matrix below to navigate directly through the underlying computational m
 The operational development lifecycle of this analytical project utilizes rigid statistical validation to process national development indices:
 
 * **Official Registry Integration:** Ingested raw monthly inflation index matrices directly from the **Pakistan Bureau of Statistics (PBS)** official demographic tracking frameworks.
-* **Descriptive Modeling:** Computed historical distribution variations, isolated standard deviations (**10.1%**), and evaluated baseline geometric means across a dense 66-month dataset to verify underlying data integrity.
+* **Descriptive Modeling:** Computed historical distribution variations, isolated period standard deviations (**10.1%**), and evaluated baseline metrics across a dense 66-month dataset to verify underlying data integrity.
 * **Visual Intelligence Ingestion:** Engineered a unified corporate dashboard schema focusing on dynamic macro-KPI metrics, seasonal trend line charts, and annual distribution matrices.
 
 ---
 
 ## 🔎 Key Empirical Findings
-* **Systemic Cost Shocks:** The empirical data isolates a historic inflationary peak during the **2023 fiscal cycle**, where average annual price indexes reached **29.21%**, signaling immense structural economic pressure.
+* **Systemic Cost Shocks:** The empirical data isolates a historic inflationary peak during the **2023 fiscal cycle**, where average annual price indexes reached a staggering maximum of **29.21%**, signaling immense structural economic pressure.
 * **Macro Stability Divergence:** The dataset documents a clear transition phase from a lower-volatility regime in 2020 (**9.32%**) to hyper-accelerated volatility zones during the mid-period macroeconomic corrections.
-* **Gradual Deceleration Vectors:** Statistical tracking confirms a systematic contraction pathway moving into 2025, with inflation stabilizing toward a **4.21% baseline layer** as external shocks moderated.
+* **Gradual Deceleration Vectors:** Statistical tracking confirms a systematic contraction pathway moving into 2025, with annual inflation moderating toward a **4.21% baseline layer**, yielding a full 66-month historical period average of **14.6%**.
 
 ---
 
